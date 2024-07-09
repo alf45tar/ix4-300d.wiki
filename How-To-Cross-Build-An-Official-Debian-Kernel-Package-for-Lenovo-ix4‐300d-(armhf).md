@@ -1,7 +1,7 @@
 # Install Cross-Build Dependency
 
 ```
-apt install fakeroot git kernel-wedge quilt ccache flex bison libssl-dev dh-exec rsync libelf-dev bc crossbuild-essential-armhf`
+apt install fakeroot git kernel-wedge quilt ccache flex bison libssl-dev dh-exec rsync libelf-dev bc crossbuild-essential-armhf
 ```
 
 # Clone Git Repo of Debian Kernel

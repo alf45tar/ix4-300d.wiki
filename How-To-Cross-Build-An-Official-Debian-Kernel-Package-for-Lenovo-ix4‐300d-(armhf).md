@@ -23,5 +23,8 @@ https://tracker.debian.org/pkg/linux
 
 The latest kernel version fo Bookworm is 6.1.94-1 as off today.
 
+# Get DFSG tarball of Kernel
 
+Simple way if it already reached archive:
 
+wget https://deb.debian.org/debian/pool/main/l/linux/linux_6.1.94-1.orig.tar.xz

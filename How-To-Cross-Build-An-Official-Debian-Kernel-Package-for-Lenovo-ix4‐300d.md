@@ -11,6 +11,9 @@ apt install python3-jinja2
 ```
 
 # Get DFSG (Debian Free Software Guidelines) of Kernel
+Check the latest kernel version for Bookworm here https://tracker.debian.org/pkg/linux
+
+The latest kernel version is 6.1.94 as off today.
 ```
 wget https://deb.debian.org/debian/pool/main/l/linux/linux_6.1.94.orig.tar.xz
 ```
@@ -21,11 +24,6 @@ git clone -n https://salsa.debian.org/kernel-team/linux.git debian-kernel
 cd debian-kernel
 git checkout bookworm
 ```
-
-Check the latest kernel version for Bookworm here
-https://tracker.debian.org/pkg/linux
-
-The latest kernel version fo Bookworm is 6.1.94 as off today.
 
 # Cross Build
 Create the following script an run it.

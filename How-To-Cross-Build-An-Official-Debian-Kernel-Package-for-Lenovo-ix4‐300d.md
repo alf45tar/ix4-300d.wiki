@@ -27,7 +27,7 @@ Create the following script into `debian-kernel` an run it.
 ```
 # This triplet is defined in
 # https://salsa.debian.org/kernel-team/linux/tree/master/debian/config/armhf/
-ARCH=Armagh
+ARCH=armhf
 FEATURESET=none
 FLAVOUR=armmp-lpae
 

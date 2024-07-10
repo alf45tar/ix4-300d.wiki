@@ -10,12 +10,16 @@ apt install fakeroot git kernel-wedge quilt ccache flex bison libssl-dev dh-exec
 apt install python3-jinja2
 ```
 
+# Get DFSG (Debian Free Software Guidelines) of Kernel
+```
+wget https://deb.debian.org/debian/pool/main/l/linux/linux_6.1.94.orig.tar.xz
+```
+
 # Clone Git Repo of Debian Kernel
 ```
 git clone -n https://salsa.debian.org/kernel-team/linux.git debian-kernel
 cd debian-kernel
 git checkout bookworm
-cd ..
 ```
 
 Check the latest kernel version for Bookworm here
@@ -23,12 +27,8 @@ https://tracker.debian.org/pkg/linux
 
 The latest kernel version fo Bookworm is 6.1.94 as off today.
 
-# Get DFSG (Debian Free Software Guidelines) of Kernel
-```
-wget https://deb.debian.org/debian/pool/main/l/linux/linux_6.1.94.orig.tar.xz
-```
-
 # Cross Build
+Create the following script an run it.
 ```
 # This triplet is defined in
 # https://salsa.debian.org/kernel-team/linux/tree/master/debian/config/armhf/

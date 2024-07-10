@@ -33,10 +33,9 @@ wget https://deb.debian.org/debian/pool/main/l/linux/linux_6.1.94.orig.tar.xz
 Cross Build
 ```
 # This triplet is defined in
-#   https://salsa.debian.org/kernel-team/linux/tree/master/debian/config/armhf/
-# and its sub-directories.
+# https://salsa.debian.org/kernel-team/linux/tree/master/debian/config/armhf/
 ARCH=armhf
-FEATURESET=armmp
+FEATURESET=none
 FLAVOUR=armmp-lpae
 
 export $(dpkg-architecture -a$ARCH)

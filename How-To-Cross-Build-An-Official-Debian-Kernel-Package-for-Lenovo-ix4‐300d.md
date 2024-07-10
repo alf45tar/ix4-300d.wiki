@@ -6,6 +6,9 @@
 ```
 apt install fakeroot git kernel-wedge quilt ccache flex bison libssl-dev dh-exec rsync libelf-dev bc crossbuild-essential-armhf
 ```
+```
+apt install python3-jinja2
+```
 
 # Clone Git Repo of Debian Kernel
 ```

@@ -20,13 +20,14 @@ git checkout bookworm
 Check the latest kernel version for Bookworm here
 https://tracker.debian.org/pkg/linux
 
-The latest kernel version fo Bookworm is 6.1.90 as off today.
+The latest kernel version fo Bookworm is 6.1.94 as off today.
 
 # Get DFSG (Debian Free Software Guidelines) of Kernel
 
 Simple way if it already reached archive:
 ```
-wget https://deb.debian.org/debian/pool/main/l/linux/linux_6.1.90.orig.tar.xz
+cd ..
+wget https://deb.debian.org/debian/pool/main/l/linux/linux_6.1.94.orig.tar.xz
 ```
 
 Cross Build

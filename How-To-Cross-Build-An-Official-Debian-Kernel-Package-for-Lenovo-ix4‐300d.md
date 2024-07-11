@@ -1,6 +1,6 @@
 # Prerequisites
 
-- A Debian Bookworm machine
+- A Debian Bookworm machine with at least 25 GB of free space
 
 # Install Cross-Build Dependency
 ```

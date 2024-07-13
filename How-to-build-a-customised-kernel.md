@@ -7,7 +7,7 @@ The easiest way to build a custom kernel (the kernel with the configuration diff
 
 1. First, prepare the kernel tree.
    ```
-   apt install linux-source
+   apt install linux-source libncurses-dev
    tar -xf /usr/src/linux-source-6.1.tar.xz
    cd linux-source-6.1
    ```

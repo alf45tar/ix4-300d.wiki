@@ -3,28 +3,31 @@ Leds are not working with mainline Debian kernel because the `armhf` kernel is n
 CONFIG_GPIO_74X164=m
 ```
 
-The easiest way to build a custom kernel (the kernel with the configuration different from the one used in the official packages) from the Debian kernel source is to use the `linux-source` package and the `make bindeb-pkg` target. First, prepare the kernel tree.
-```
-apt install linux-source
-tar -xf /usr/src/linux-source-6.1.tar.xz
-cd linux-source-6.1
-```
+The easiest way to build a custom kernel (the kernel with the configuration different from the one used in the official packages) from the Debian kernel source is to use the `linux-source` package and the `make bindeb-pkg` target.
 
-Generate a configuration based on the running kernel and the currently loaded modules
-```
-make localmodconfig
-```
+1. First, prepare the kernel tree.
+   ```
+   apt install linux-source
+   tar -xf /usr/src/linux-source-6.1.tar.xz
+   cd linux-source-6.1
+   ```
 
-Use the console-based menu configuration by invoking the command
-```
-make nconfig
-```
+2. Generate a configuration based on the running kernel and the currently loaded modules
+   ```
+   make localmodconfig
+   ```
 
-After the configuration process is finished, the new or updated kernel configuration will be stored in `.config` file in the top-level directory. The build is started using the commands
-```
-make clean
-make bindeb-pkg
-```
+3. Use the console-based menu configuration by invoking the command
+   ```
+   make nconfig
+   ```
+   After the configuration process is finished, the new or updated kernel configuration will be stored in `.config` file in the top-level directory. 
+
+4. The build is started using the commands
+   ```
+   make clean
+   make bindeb-pkg
+   ```
 
 
 After reboot leds are availbale under `/sys/class/leds`.

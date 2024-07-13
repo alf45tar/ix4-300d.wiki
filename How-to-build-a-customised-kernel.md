@@ -7,7 +7,7 @@ The easiest way to build a custom kernel (the kernel with the configuration diff
 
 1. First, prepare the kernel tree.
    ```
-   apt install linux-source libncurses-dev
+   apt install linux-source
    tar -xf /usr/src/linux-source-6.1.tar.xz
    cd linux-source-6.1
    ```
@@ -19,6 +19,7 @@ The easiest way to build a custom kernel (the kernel with the configuration diff
 
 3. Use the console-based menu configuration by invoking the command
    ```
+   apt install libncurses-dev
    make nconfig
    ```
    After the configuration process is finished, the new or updated kernel configuration will be stored in `.config` file in the top-level directory. 

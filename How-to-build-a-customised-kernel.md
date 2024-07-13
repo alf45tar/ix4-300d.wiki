@@ -28,6 +28,18 @@ The easiest way to build a custom kernel (the kernel with the configuration diff
    make clean
    make bindeb-pkg
    ```
+   As a result of the build, a custom kernel package `linux-image-6.1.90-1_armhf-lpae.deb` (name will reflect the version of the kernel and build number) will be created in the directory one level above the top of the tree.
 
+5. It may be installed using `dpkg` just as any other package:
+   ```
+   dpkg -i ../linux-image-6.1.90-1_armhf-lpae.deb
+   ```
+This command will unpack the kernel, generate the initrd if necessary (see [Chapter 7, Managing the initial ramfs (initramfs) archive](https://kernel-team.pages.debian.net/kernel-handbook/ch-initramfs.html) for details), and configure the bootloader to make the newly installed kernel the default one.
 
-After reboot leds are availbale under `/sys/class/leds`.
+6. If this command completed without any problems, you can reboot using the
+   ```
+   reboot
+   ```
+   command to boot the new kernel.
+
+7. After reboot leds are availbale under `/sys/class/leds`.

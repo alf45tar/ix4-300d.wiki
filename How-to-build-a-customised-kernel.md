@@ -34,7 +34,7 @@ The easiest way to build a custom kernel (the kernel with the configuration diff
    ```
    dpkg -i ../linux-image-6.1.90-1_armhf-lpae.deb
    ```
-This command will unpack the kernel, generate the initrd if necessary (see [Chapter 7, Managing the initial ramfs (initramfs) archive](https://kernel-team.pages.debian.net/kernel-handbook/ch-initramfs.html) for details), and configure the bootloader to make the newly installed kernel the default one.
+   This command will unpack the kernel, generate the initrd if necessary, and configure the bootloader to make the newly installed kernel the default one.
 
 6. If this command completed without any problems, you can reboot using the
    ```

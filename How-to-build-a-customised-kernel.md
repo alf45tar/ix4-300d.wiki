@@ -5,6 +5,8 @@ CONFIG_GPIO_74X164=m
 
 The easiest way to build a custom kernel (the kernel with the configuration different from the one used in the official packages) from the Debian kernel source is to use the `linux-source` package and the `make bindeb-pkg` target.
 
+The following commands must be executed on `ix4-300d` in a folder (for example `/srv` works for me) with at least 20 GB of available space.
+
 1. First, prepare the kernel tree.
    ```
    apt install linux-source

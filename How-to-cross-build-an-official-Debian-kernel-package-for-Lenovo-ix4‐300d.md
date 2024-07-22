@@ -23,13 +23,15 @@ git checkout bookworm
 ```
 
 # Cross Build
-Create the following script into `debian-kernel` an run it.
+Create the following script one level above `debian-kernel` an run it.
 ```
 # This triplet is defined in
 # https://salsa.debian.org/kernel-team/linux/tree/master/debian/config/armhf/
 ARCH=armhf
 FEATURESET=none
 FLAVOUR=armmp-lpae
+
+cd debian-kernel
 
 export $(dpkg-architecture -a$ARCH)
 export PATH=/usr/lib/ccache:$PATH
@@ -47,7 +49,7 @@ fakeroot make -f debian/rules clean
 
 # Unpack the original tarball ../linux_X.Y.Z.orig.tar.xz) in ../orig
 fakeroot make -f debian/rules orig
-
+echo "CONFIG_GPIO_74X164=m" >> debian/config/config
 fakeroot make -f debian/rules source
 
 # Setup the build environment for a particular architecture, feature set, and flavour. 

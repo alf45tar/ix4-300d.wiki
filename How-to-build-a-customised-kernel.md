@@ -24,6 +24,9 @@ The following commands must be executed on `ix4-300d` in a folder (for example `
    apt install libncurses-dev
    make nconfig
    ```
+
+   Linux Kernel Configuration─>Device Drivers─>GPIO Support─>SPI GPIO expanders─>74x164 serial-in/parallel-out 8-bits shift register
+
    After the configuration process is finished, the new or updated kernel configuration will be stored in `.config` file in the top-level directory. 
 
 4. The build is started using the commands

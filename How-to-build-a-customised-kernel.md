@@ -42,14 +42,13 @@ The following commands must be executed on `ix4-300d` in a folder (for example `
    ```
    This command will unpack the kernel, generate the initrd if necessary, and configure the bootloader to make the newly installed kernel the default one.
 
-6. 
+6. Prepare the files for U-Boot bootloader
    ```
    cd /boot
    cat vmlinuz dtb > vmlinuz_ix4_300d
    mkimage -A arm -O linux -T kernel  -C none -a 0x04000000 -e 0x04000000 -n "Linux Customized" -d vmlinuz_ix4_300d uImage
    mkimage -A arm -O linux -T ramdisk -C none -a 0x2000000  -e 0x2000000  -n "Linux Customized" -d initrd.img       uInitrd
    ```
-
 
 7. If this command completed without any problems, you can reboot using the
    ```

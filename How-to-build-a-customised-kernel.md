@@ -31,7 +31,6 @@ The following commands must be executed on `ix4-300d` in a folder (for example `
 
 4. The build is started using the commands
    ```
-   make clean
    make bindeb-pkg
    ```
    As a result of the build, a custom kernel package `linux-image-6.1.90-1_armhf-lpae.deb` (name will reflect the version of the kernel and build number) will be created in the directory one level above the top of the tree.

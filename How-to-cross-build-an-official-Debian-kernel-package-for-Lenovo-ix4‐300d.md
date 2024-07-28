@@ -10,9 +10,9 @@ sudo apt install fakeroot git kernel-wedge quilt ccache flex bison libssl-dev dh
 # Get the original kernel tarball
 Check the latest kernel version for Bookworm here https://tracker.debian.org/pkg/linux
 
-The latest kernel version is 6.1.94 as off today.
+The latest kernel version is 6.1.99 as off today.
 ```
-wget https://deb.debian.org/debian/pool/main/l/linux/linux_6.1.94.orig.tar.xz
+wget https://deb.debian.org/debian/pool/main/l/linux/linux_6.1.99.orig.tar.xz
 ```
 
 # Clone Git Repo of Debian Kernel

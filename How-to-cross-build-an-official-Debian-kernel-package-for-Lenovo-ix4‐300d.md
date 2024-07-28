@@ -20,6 +20,7 @@ wget https://deb.debian.org/debian/pool/main/l/linux/linux_6.1.99.orig.tar.xz
 git clone -n https://salsa.debian.org/kernel-team/linux.git debian-kernel
 cd debian-kernel
 git checkout bookworm
+cd ..
 ```
 
 # Cross Build

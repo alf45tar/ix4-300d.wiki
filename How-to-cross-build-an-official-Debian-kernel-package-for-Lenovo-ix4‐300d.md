@@ -50,7 +50,10 @@ fakeroot make -f debian/rules clean
 
 # Unpack the original tarball ../linux_X.Y.Z.orig.tar.xz) in ../orig
 fakeroot make -f debian/rules orig
+
+# Add the missing config for enable leds
 echo "CONFIG_GPIO_74X164=m" >> debian/config/config
+
 fakeroot make -f debian/rules source
 
 # Setup the build environment for a particular architecture, feature set, and flavour. 
@@ -59,6 +62,8 @@ fakeroot make -f debian/rules.gen setup_${ARCH}_${FEATURESET}_${FLAVOUR}
 # Builds the architecture-specific binary package for the specified architecture, feature set, and flavour.
 # It compiles the source code into binaries and packages them into a Debian package file.
 fakeroot make -f debian/rules.gen binary-arch_${ARCH}_${FEATURESET}_${FLAVOUR}
+
+cd ..
 ```
 
 # Install the kernel on ix4-300d

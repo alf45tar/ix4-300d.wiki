@@ -67,14 +67,14 @@ cd ..
 ```
 
 # Install the kernel on ix4-300d
-Copy the file on `ix4-300d` and install it using using `dpkg` just as any other package:
+Copy the file on `ix4-300d` and install it using using `dpkg` just as any other package. The following commands must be executed on `ix4-300d`.
 ```
 dpkg -i linux-image-6.1.99-1_armhf-lpae.deb
 ```
 This command will unpack the kernel, generate the initrd if necessary, and configure the standard bootloader to make the newly installed kernel the default one.
 
 # Prepare the files for U-Boot bootloader
-U-Boot bootloader needs 2 additional files: `uImage` and 'uInitrd`. Create them with the following commands:
+U-Boot bootloader needs 2 additional files: `uImage` and `uInitrd`. Create them with the following commands:
 ```
 cd /boot
 cat vmlinuz dtb > vmlinuz_ix4_300d
